@@ -13,6 +13,158 @@ MC.haftaninSorulari = {
  "aciklama": "Haftanın Soruları ve soru bankası. En yeni soru en üstte. cozum alanı pazar akşamı doldurulur.",
  "sorular": [
   {
+   "id": "2026-H49-mat",
+   "hafta": "2026-H49",
+   "tur": "matematik",
+   "baslik": "Kareye tamamla, noktaları say",
+   "seviye": "Ortaokul 7–8 · Lise 9",
+   "konu": [
+    "Cebir",
+    "Kareye tamamlama"
+   ],
+   "zorluk": 2,
+   "baslangic": "2026-11-30",
+   "cozumTarihi": "2026-12-06",
+   "metin": "x ve y tam sayılar olmak üzere<br>x<sup>2</sup> − 2xy + 2y<sup>2</sup> − 6y + 2026 ≤ 2030<br>eşitsizliğini sağlayan kaç tane (x, y) ikilisi vardır? (Örneğin (3, 3) böyle bir ikilidir: 9 − 18 + 18 − 18 + 2026 = 2017 ≤ 2030.)",
+   "ipuclari": [
+    "Sol taraftaki ifadeyi tek tek denemek yerine iki tam karenin toplamı olarak yazmayı dene. İşe x<sup>2</sup> − 2xy terimini bir tam kareye tamamlayarak başla.",
+    "x<sup>2</sup> − 2xy + 2y<sup>2</sup> = (x − y)<sup>2</sup> + y<sup>2</sup> olur. Geriye kalan y<sup>2</sup> − 6y terimini de kareye tamamla. Eşitsizlik hangi basit biçime dönüşüyor?",
+    "(x − y)<sup>2</sup> + (y − 3)<sup>2</sup> ≤ 13 elde edilir. u = x − y ve v = y − 3 de tam sayılardır ve her (u, v) ikilisi tam olarak bir (x, y) ikilisine karşılık gelir. u<sup>2</sup> + v<sup>2</sup> ≤ 13 olan (u, v) tam sayı ikililerini u = 0, ±1, ±2, ±3 durumlarına ayırarak say."
+   ],
+   "birim": "",
+   "esin": "TÜBİTAK Ortaokul 1. aşama cebir (kareye tamamlama) tarzında özgün soru",
+   "hazirlayan": "Master Class",
+   "cevapOzet": "5ab8d1b48b7866063eb74c157ea39e39be1f7be8bf9b4f6f417c7893f2ee8e2b",
+   "cozum": null,
+   "cevapAcik": null
+  },
+  {
+   "id": "2026-H49-geo",
+   "hafta": "2026-H49",
+   "tur": "geometri",
+   "baslik": "Açıortay ve kenar toplamı",
+   "seviye": "Ortaokul 7–8 · Lise 9",
+   "konu": [
+    "Geometri",
+    "Açı",
+    "Eşlik"
+   ],
+   "zorluk": 2,
+   "baslangic": "2026-11-30",
+   "cozumTarihi": "2026-12-06",
+   "metin": "ABC üçgeninde [AD], A açısının açıortayı ve D noktası [BC] kenarı üzerinde olsun. s(ABC) = 76° ve |AC| = |AB| + |BD| olduğuna göre s(BAC) = x kaç derecedir?",
+   "ipuclari": [
+    "|AB| + |BD| toplamı tek bir parça değil. Bu eşitliği kullanmak için |AB| uzunluğunu [AC] üzerine taşımayı düşün.",
+    "[AC] üzerinde |AE| = |AB| olacak biçimde bir E noktası al ve [DE]'yi çiz. ABD ile AED üçgenlerini karşılaştır: hangi kenarlar ve açılar eşit?",
+    "ABD ≅ AED olduğundan |DE| = |DB| ve s(AED) = 76° olur. Ayrıca |EC| = |AC| − |AE| = |BD|. EDC üçgeni nasıl bir üçgendir? s(AED) açısı EDC üçgeninin bir dış açısıdır."
+   ],
+   "cevapMetin": "66",
+   "birim": "°",
+   "esin": "TÜBİTAK Ortaokul 1. aşama geometri (açı, ek çizim) tarzında özgün soru",
+   "hazirlayan": "Master Class",
+   "sekil": {
+    "nesne": [
+     {
+      "id": "A",
+      "tur": "nokta",
+      "ad": "A",
+      "x": 311.3,
+      "y": 193.81
+     },
+     {
+      "id": "B",
+      "tur": "nokta",
+      "ad": "B",
+      "x": 220,
+      "y": 560
+     },
+     {
+      "id": "C",
+      "tur": "nokta",
+      "ad": "C",
+      "x": 780,
+      "y": 560
+     },
+     {
+      "id": "D",
+      "tur": "nokta",
+      "ad": "D",
+      "x": 437.39,
+      "y": 560
+     },
+     {
+      "id": "AB",
+      "tur": "parca",
+      "p": "A",
+      "q": "B"
+     },
+     {
+      "id": "BC",
+      "tur": "parca",
+      "p": "B",
+      "q": "C"
+     },
+     {
+      "id": "AC",
+      "tur": "parca",
+      "p": "A",
+      "q": "C"
+     },
+     {
+      "id": "AD",
+      "tur": "parca",
+      "p": "A",
+      "q": "D"
+     },
+     {
+      "id": "yBAD",
+      "tur": "yay",
+      "a": "B",
+      "v": "A",
+      "c": "D",
+      "n": 1
+     },
+     {
+      "id": "yDAC",
+      "tur": "yay",
+      "a": "D",
+      "v": "A",
+      "c": "C",
+      "n": 1
+     },
+     {
+      "id": "aABC",
+      "tur": "aci",
+      "a": "A",
+      "v": "B",
+      "c": "C",
+      "metin": "76"
+     },
+     {
+      "id": "aBAC",
+      "tur": "aci",
+      "a": "B",
+      "v": "A",
+      "c": "C",
+      "metin": "x"
+     }
+    ],
+    "olcek": null,
+    "uyduruldu": true
+   },
+   "cozum": null,
+   "cevapAcik": null,
+   "svg": {
+    "icerik": "<rect x=\"-2000\" y=\"-2000\" width=\"5000\" height=\"4700\" fill=\"#0a1416\"/><line x1=\"311.3\" y1=\"193.81\" x2=\"220\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"220\" y1=\"560\" x2=\"780\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"311.3\" y1=\"193.81\" x2=\"780\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"311.3\" y1=\"193.81\" x2=\"437.39\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M305.49395960415586 217.09711864790975 A24 24 0 0 0 319.1136728968209 216.5024330088575\" fill=\"none\" stroke=\"#5fd39d\" stroke-width=\"2.4\"/><path d=\"M319.1136728968209 216.5024330088575 A24 24 0 0 0 330.21223015451994 208.58591115912878\" fill=\"none\" stroke=\"#5fd39d\" stroke-width=\"2.4\"/><path d=\"M228.2252238941125 527.0099152487945 A34 34 0 0 1 254 560\" fill=\"none\" stroke=\"#ffb04a\" stroke-width=\"2.4\"/><text x=\"264.12853920682716\" y=\"525.5228767518008\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">76°</text><path d=\"M303.0747761058875 226.80008475120547 A34 34 0 0 0 338.0923260522366 214.74254080876577\" fill=\"none\" stroke=\"#ff6fa0\" stroke-width=\"2.4\"/><text x=\"329.5318633490835\" y=\"246.75902415361728\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ff6fa0\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">x</text><circle cx=\"311.3\" cy=\"193.81\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"302.96719642688396\" y=\"175.62857033641566\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">A</text><circle cx=\"220\" cy=\"560\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"201.57052480236501\" y=\"567.7688122605555\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">B</text><circle cx=\"780\" cy=\"560\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"799.3229178662722\" y=\"565.1599268534833\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">C</text><circle cx=\"437.39\" cy=\"560\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"437.4375161825638\" y=\"579.9999435552302\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">D</text>",
+    "kutu": {
+     "x": 150,
+     "y": 123.81,
+     "w": 700,
+     "h": 506.19
+    }
+   }
+  },
+  {
    "id": "2026-H48-mat",
    "hafta": "2026-H48",
    "tur": "matematik",
@@ -35,8 +187,8 @@ MC.haftaninSorulari = {
    "esin": "TÜBİTAK Lise 1. aşama sayılar teorisi (ebob-ekok) tarzında özgün soru",
    "hazirlayan": "Master Class",
    "cevapOzet": "a23275d05ca97ab889f93fface5171fdd2c6b2b1b292ca183af36022f9c15ef0",
-   "cozum": null,
-   "cevapAcik": null
+   "cozum": "<p><b>1. Ebob'u dışarı al.</b> ebob(a, b) = d diyelim ve a = d·x, b = d·y yazalım. Burada x ile y <b>aralarında asaldır</b> (ortak bir böleni olsaydı d en büyük ortak bölen olamazdı) ve a &lt; b olduğundan x &lt; y. Aralarında asal sayılar için ekok(x, y) = xy olduğundan <b>ekok(a, b) = d·x·y</b>.</p>\n<p><b>2. Denklem.</b> ekok(a, b) − ebob(a, b) = d·xy − d = d(xy − 1) = 2026. Demek ki d, 2026'nın bir bölenidir. 2026 = 2 · 1013 ve 1013 asal olduğundan d ∈ {1, 2, 1013, 2026} ve her durumda <b>xy = 2026/d + 1</b>:</p>\n<p>d = 1 → xy = 2027 · d = 2 → xy = 1014 · d = 1013 → xy = 3 · d = 2026 → xy = 2.</p>\n<p><b>3. Aralarında asal çarpanlara ayırma.</b> Bir N sayısını x &lt; y olmak üzere aralarında asal iki çarpana ayırırken N'nin her asal kuvveti bütünüyle ya x'e ya y'ye gider. N'nin birbirinden farklı k asal böleni varsa 2<sup>k</sup> sıralı ayrım, yani N &gt; 1 için <b>2<sup>k − 1</sup></b> tane x &lt; y ayrımı vardır.</p>\n<p>• 2027 asaldır (√2027 &lt; 46 ve 45'e kadar hiçbir asal 2027'yi bölmez): k = 1, <b>1</b> ayrım → (a, b) = (1, 2027).</p>\n<p>• 1014 = 2 · 3 · 13<sup>2</sup>: k = 3, <b>4</b> ayrım: (x, y) = (1, 1014), (2, 507), (3, 338), (6, 169) → (a, b) = (2, 2028), (4, 1014), (6, 676), (12, 338).</p>\n<p>• 3: <b>1</b> ayrım → (1013, 3039). • 2: <b>1</b> ayrım → (2026, 4052).</p>\n<p><b>4. Sonuç.</b> 1 + 4 + 1 + 1 = <b>7</b> ikili vardır. (Kontrol: (6, 676) için ebob = 2, ekok = 2028.)</p>\n<p><i>Bir adım ileri:</i> Aynı soruyu ekok(a, b) + ebob(a, b) = 2026 için çöz. Bu kez d(xy + 1) = 2026 olur; xy = 2025, 1012, 1, 0 durumlarından hangileri işe yarar? (Cevap: 2025 = 3<sup>4</sup>·5<sup>2</sup> → 2 ikili, 1012 = 2<sup>2</sup>·11·23 → 4 ikili; xy = 1 ise a = b olur. Toplam 6.)</p>",
+   "cevapAcik": "7"
   },
   {
    "id": "2026-H48-geo",
@@ -185,8 +337,8 @@ MC.haftaninSorulari = {
    },
    "esin": "TÜBİTAK Lise 1. aşama geometri (üçgen merkezleri, çember) tarzında özgün soru",
    "hazirlayan": "Master Class",
-   "cozum": null,
-   "cevapAcik": null,
+   "cozum": "<p><b>1. Ek çizim: B'den dik, |BC|'yi bul.</b> B'den CA doğrusuna dik inelim; ayak H, [CA]'nın A tarafındaki uzantısında olur. m(BAH) = 180° − 120° = 60° olduğundan BHA bir 30°-60°-90° üçgenidir: |AH| = 7/2 ve |BH| = 7√3/2. BHC dik üçgeninde |CH| = 8 + 7/2 = 23/2 olduğundan</p>\n<p>|BC|<sup>2</sup> = (23/2)<sup>2</sup> + (7√3/2)<sup>2</sup> = 529/4 + 147/4 = 676/4 = 169, yani <b>|BC| = 13</b>.</p>\n<p><b>2. Ek çizim: [DB] ve [DC]. Eşkenar üçgen.</b> AI, A açısının açıortayıdır: m(BAD) = m(DAC) = 60°. Çevrel çemberde aynı yayı gören çevre açıları eşittir: m(DBC) = m(DAC) = 60° (DC yayı) ve m(DCB) = m(DAB) = 60° (DB yayı). Öyleyse BDC <b>eşkenar üçgendir</b> ve |DB| = |DC| = |BC| = 13.</p>\n<p><b>3. Ek çizim: [BI]. İkizkenar DBI.</b> I iç teğet çemberin merkezi olduğundan BI de B açısının açıortayıdır; m(ABI) = m(IBC) = β diyelim. Bir yanda m(DBI) = m(DBC) + m(CBI) = 60° + β. Öte yanda m(DIB), ABI üçgeninin I köşesindeki dış açısıdır: m(DIB) = m(BAI) + m(ABI) = 60° + β. İki açı eşit, yani DBI ikizkenar ve <b>|DI| = |DB|</b>.</p>\n<p><b>4. Sonuç.</b> x = |DI| = |DB| = |BC| = <b>13</b>.</p>\n<p><i>Başka bir yol (kosinüs teoremi ve iç teğet):</i> |BC|<sup>2</sup> = 7<sup>2</sup> + 8<sup>2</sup> − 2·7·8·cos 120° = 169. A'dan iç teğet çembere teğet uzunluğu (7 + 8 − 13)/2 = 1 ve m(IAB) = 60° olduğundan |AI| = 1 / cos 60° = 2. ABDC kirişler dörtgeninde Batlamyus teoremi: |AD|·13 = 7·|DC| + 8·|DB| = 15·13, yani |AD| = 15 ve |DI| = 15 − 2 = 13.</p>\n<p><i>Bir adım ileri:</i> 3. adımdaki eşitlik her üçgende geçerlidir: AI doğrusunun çevrel çemberi kestiği D noktası için <b>|DB| = |DI| = |DC|</b> (B, I, C noktaları merkezi D olan bir çember üzerindedir). Bunu A açısı 120° değilken de gösterebilir misin? Bu soruda |AD| kaçtır? (Cevap: 15.)</p>",
+   "cevapAcik": "13",
    "svg": {
     "icerik": "<rect x=\"-2000\" y=\"-2000\" width=\"5000\" height=\"4700\" fill=\"#0a1416\"/><circle cx=\"500\" cy=\"369.37\" r=\"285.2135748873114\" fill=\"none\" stroke=\"#5fd39d\" stroke-width=\"2.5\"/><line x1=\"478.08\" y1=\"85\" x2=\"253\" y2=\"226.76\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"253\" y1=\"226.76\" x2=\"747\" y2=\"226.76\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"478.08\" y1=\"85\" x2=\"747\" y2=\"226.76\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"478.08\" y1=\"85\" x2=\"500\" y2=\"654.58\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M449.3105597227863 103.11958349785769 A34 34 0 0 0 479.3863825125836 118.97489315260339\" fill=\"none\" stroke=\"#ffb04a\" stroke-width=\"2.4\"/><text x=\"451.9647619246817\" y=\"134.53780718067208\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">60°</text><path d=\"M479.3863825125836 118.97489315260339 A34 34 0 0 0 508.15692653158703 100.85492006960351\" fill=\"none\" stroke=\"#ffb04a\" stroke-width=\"2.4\"/><text x=\"507.9236595350175\" y=\"132.38518740659316\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">60°</text><text x=\"354.8814214718484\" y=\"138.95679983693313\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">7</text><text x=\"621.866423570355\" y=\"138.18769027553702\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">8</text><text x=\"470.5147980436259\" y=\"408.52922218047786\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ff6fa0\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">x</text><circle cx=\"478.08\" cy=\"85\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"476.5908330132864\" y=\"65.0555175127134\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">A</text><circle cx=\"253\" cy=\"226.76\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"233.60534756819112\" y=\"221.87661418180681\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">B</text><circle cx=\"747\" cy=\"226.76\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"766.4554044334136\" y=\"222.1245670825361\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">C</text><circle cx=\"500\" cy=\"369.37\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"520\" y=\"369.37\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">O</text><circle cx=\"481\" cy=\"160.94\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"497.38463841038083\" y=\"172.40924688726656\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">I</text><circle cx=\"500\" cy=\"654.58\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"500.3712490946143\" y=\"674.5765540558805\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">D</text>",
     "kutu": {
@@ -195,7 +347,258 @@ MC.haftaninSorulari = {
      "w": 634,
      "h": 709.58
     }
-   }
+   },
+   "adimlar": [
+    {
+     "baslik": "Ek çizim: B'den dik",
+     "metin": "<p>Önce |BC|'yi bulalım. B'den CA doğrusuna dik inelim; ayak <b>H</b>, [CA]'nın A tarafındaki uzantısında olur. m(BAH) = 180° − 120° = 60° olduğundan BHA bir 30°-60°-90° üçgenidir: |AH| = 7/2 ve |BH| = 7√3/2.</p><p>BHC dik üçgeninde |CH| = 8 + 7/2 = 23/2 ve |BC|² = (23/2)² + (7√3/2)² = 529/4 + 147/4 = 169, yani <b>|BC| = 13</b>.</p>",
+     "ekle": [
+      {
+       "id": "H",
+       "tur": "nokta",
+       "ad": "H",
+       "uzerinde": "AC",
+       "t": -0.4375
+      },
+      {
+       "id": "AH",
+       "tur": "parca",
+       "p": "A",
+       "q": "H"
+      },
+      {
+       "id": "BH",
+       "tur": "parca",
+       "p": "B",
+       "q": "H"
+      },
+      {
+       "id": "n_BHA",
+       "tur": "aci",
+       "a": "B",
+       "v": "H",
+       "c": "A",
+       "metin": "90"
+      },
+      {
+       "id": "n_BAH",
+       "tur": "aci",
+       "a": "B",
+       "v": "A",
+       "c": "H",
+       "metin": "60"
+      },
+      {
+       "id": "uBC",
+       "tur": "uz",
+       "a": "B",
+       "b": "C",
+       "metin": "13"
+      }
+     ],
+     "vurgu": [
+      "AH",
+      "BH"
+     ],
+     "bolge": [
+      [
+       "B",
+       "H",
+       "C"
+      ]
+     ],
+     "gizle": [
+      "uDI",
+      "aA1",
+      "aA2"
+     ],
+     "svg": {
+      "icerik": "<rect x=\"-2000\" y=\"-2000\" width=\"5000\" height=\"4700\" fill=\"#0a1416\"/><polygon points=\"253,226.76 360.4275,22.98000000000001 747,226.76\" fill=\"#ffb04a\" fill-opacity=\".22\" stroke=\"#ffb04a\" stroke-opacity=\".7\" stroke-width=\"2\" stroke-dasharray=\"6 5\" stroke-linejoin=\"round\"/><circle cx=\"500\" cy=\"369.37\" r=\"285.2135748873114\" fill=\"none\" stroke=\"#5fd39d\" stroke-width=\"2.5\"/><line x1=\"478.08\" y1=\"85\" x2=\"253\" y2=\"226.76\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"253\" y1=\"226.76\" x2=\"747\" y2=\"226.76\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"478.08\" y1=\"85\" x2=\"747\" y2=\"226.76\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"478.08\" y1=\"85\" x2=\"500\" y2=\"654.58\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"478.08\" y1=\"85\" x2=\"360.4275\" y2=\"22.98000000000001\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"253\" y1=\"226.76\" x2=\"360.4275\" y2=\"22.980000000000018\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"354.8814214718484\" y=\"138.95679983693313\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">7</text><text x=\"621.866423570355\" y=\"138.18769027553702\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">8</text><path d=\"M352.9660477696135 37.13368258135176 L367.11989554918387 44.59482143763577 L374.58134777957036 30.44113885628402\" fill=\"none\" stroke=\"#ffb04a\" stroke-width=\"2.4\"/><path d=\"M444.23359967386625 106.31715705630316 A40 40 0 0 1 442.6953805510741 66.34715285928998\" fill=\"none\" stroke=\"#ffb04a\" stroke-width=\"2.4\"/><text x=\"416.1258614348767\" y=\"87.38426396472862\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">60°</text><text x=\"500\" y=\"206.76\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">13</text><circle cx=\"478.08\" cy=\"85\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"476.5908330132864\" y=\"65.0555175127134\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">A</text><circle cx=\"253\" cy=\"226.76\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"233.60534756819112\" y=\"221.87661418180681\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">B</text><circle cx=\"747\" cy=\"226.76\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"766.4554044334136\" y=\"222.1245670825361\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">C</text><circle cx=\"500\" cy=\"369.37\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"520\" y=\"369.37\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">O</text><circle cx=\"481\" cy=\"160.94\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"497.38463841038083\" y=\"172.40924688726656\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">I</text><circle cx=\"500\" cy=\"654.58\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"500.3712490946143\" y=\"674.5765540558805\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">D</text><circle cx=\"360.4275\" cy=\"22.98000000000001\" r=\"8\" fill=\"#ffb04a\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"351.4494289971698\" y=\"5.1083956772723305\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">H</text>",
+      "kutu": {
+       "x": 183,
+       "y": -47.01999999999999,
+       "w": 634,
+       "h": 771.6
+      }
+     }
+    },
+    {
+     "baslik": "Ek çizim: [DB] ve [DC]",
+     "metin": "<p>AI, A açısının açıortayıdır: m(BAD) = m(DAC) = <b>60°</b>. [DB] ve [DC]'yi çizelim. Aynı yayı gören çevre açıları eşittir: m(DBC) = m(DAC) = 60° (DC yayı) ve m(DCB) = m(DAB) = 60° (DB yayı).</p><p>Demek ki BDC <b>eşkenar üçgendir</b>: |DB| = |DC| = |BC| = <b>13</b>.</p>",
+     "ekle": [
+      {
+       "id": "DB",
+       "tur": "parca",
+       "p": "D",
+       "q": "B"
+      },
+      {
+       "id": "DC",
+       "tur": "parca",
+       "p": "D",
+       "q": "C"
+      },
+      {
+       "id": "n_DBC",
+       "tur": "aci",
+       "a": "D",
+       "v": "B",
+       "c": "C",
+       "metin": "60"
+      },
+      {
+       "id": "n_DCB",
+       "tur": "aci",
+       "a": "B",
+       "v": "C",
+       "c": "D",
+       "metin": "60"
+      }
+     ],
+     "vurgu": [
+      "DB",
+      "DC",
+      "aA1",
+      "aA2"
+     ],
+     "bolge": [
+      [
+       "B",
+       "D",
+       "C"
+      ]
+     ],
+     "gizle": [
+      "uDI",
+      "n_BHA",
+      "n_BAH",
+      "uAB",
+      "uAC"
+     ],
+     "svg": {
+      "icerik": "<rect x=\"-2000\" y=\"-2000\" width=\"5000\" height=\"4700\" fill=\"#0a1416\"/><polygon points=\"253,226.76 500,654.58 747,226.76\" fill=\"#ffb04a\" fill-opacity=\".22\" stroke=\"#ffb04a\" stroke-opacity=\".7\" stroke-width=\"2\" stroke-dasharray=\"6 5\" stroke-linejoin=\"round\"/><circle cx=\"500\" cy=\"369.37\" r=\"285.2135748873114\" fill=\"none\" stroke=\"#5fd39d\" stroke-width=\"2.5\"/><line x1=\"478.08\" y1=\"85\" x2=\"253\" y2=\"226.76\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"253\" y1=\"226.76\" x2=\"747\" y2=\"226.76\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"478.08\" y1=\"85\" x2=\"747\" y2=\"226.76\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"478.08\" y1=\"85\" x2=\"500\" y2=\"654.58\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"478.08\" y1=\"85\" x2=\"360.4275\" y2=\"22.98000000000001\" stroke=\"#5fd39d\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"10 7\"/><line x1=\"253\" y1=\"226.76\" x2=\"360.4275\" y2=\"22.980000000000018\" stroke=\"#5fd39d\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"10 7\"/><line x1=\"500\" y1=\"654.58\" x2=\"253\" y2=\"226.76\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"500\" y1=\"654.58\" x2=\"747\" y2=\"226.76\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M449.3105597227863 103.11958349785769 A34 34 0 0 0 479.3863825125836 118.97489315260339\" fill=\"none\" stroke=\"#ffb04a\" stroke-width=\"2.4\"/><text x=\"451.9647619246817\" y=\"134.53780718067208\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">60°</text><path d=\"M479.3863825125836 118.97489315260339 A34 34 0 0 0 508.15692653158703 100.85492006960351\" fill=\"none\" stroke=\"#ffb04a\" stroke-width=\"2.4\"/><text x=\"507.9236595350175\" y=\"132.38518740659316\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">60°</text><text x=\"500\" y=\"206.76\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">13</text><path d=\"M272.9998790189476 261.4010859995391 A40 40 0 0 0 293 226.76\" fill=\"none\" stroke=\"#ffb04a\" stroke-width=\"2.4\"/><text x=\"306.69352090206445\" y=\"257.76009376017385\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">60°</text><path d=\"M707 226.76 A40 40 0 0 0 727.0001209810524 261.4010859995391\" fill=\"none\" stroke=\"#ffb04a\" stroke-width=\"2.4\"/><text x=\"693.3064790979356\" y=\"257.76009376017385\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">60°</text><circle cx=\"478.08\" cy=\"85\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"476.5908330132864\" y=\"65.0555175127134\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">A</text><circle cx=\"253\" cy=\"226.76\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"233.60534756819112\" y=\"221.87661418180681\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">B</text><circle cx=\"747\" cy=\"226.76\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"766.4554044334136\" y=\"222.1245670825361\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">C</text><circle cx=\"500\" cy=\"369.37\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"520\" y=\"369.37\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">O</text><circle cx=\"481\" cy=\"160.94\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"497.38463841038083\" y=\"172.40924688726656\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">I</text><circle cx=\"500\" cy=\"654.58\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"500.3712490946143\" y=\"674.5765540558805\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">D</text><circle cx=\"360.4275\" cy=\"22.98000000000001\" r=\"5.5\" fill=\"#5fd39d\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"351.4494289971698\" y=\"5.1083956772723305\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#5fd39d\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">H</text>",
+      "kutu": {
+       "x": 183,
+       "y": -47.01999999999999,
+       "w": 634,
+       "h": 771.6
+      }
+     }
+    },
+    {
+     "baslik": "[BI] ve ikizkenar DBI",
+     "metin": "<p>[BI]'yı çizelim; BI, B açısının açıortayıdır. m(ABC) = 2β diyelim: m(ABI) = m(IBC) = β.</p><p>m(DBI) = m(DBC) + m(CBI) = 60° + β. m(DIB) ise ABI üçgeninin dış açısıdır: m(DIB) = m(BAI) + m(ABI) = 60° + β. İki açı eşit olduğundan DBI <b>ikizkenardır</b>: <b>|DI| = |DB|</b>.</p>",
+     "ekle": [
+      {
+       "id": "BI",
+       "tur": "parca",
+       "p": "B",
+       "q": "I"
+      },
+      {
+       "id": "y_ABI",
+       "tur": "yay",
+       "a": "A",
+       "v": "B",
+       "c": "I",
+       "n": 1
+      },
+      {
+       "id": "y_IBC",
+       "tur": "yay",
+       "a": "I",
+       "v": "B",
+       "c": "C",
+       "n": 1
+      }
+     ],
+     "vurgu": [
+      "BI",
+      "DB",
+      "AD"
+     ],
+     "bolge": [
+      [
+       "D",
+       "B",
+       "I"
+      ]
+     ],
+     "gizle": [
+      "uDI",
+      "aA2",
+      "n_BHA",
+      "n_BAH",
+      "uAB",
+      "uAC",
+      "n_DCB",
+      "uBC",
+      "n_DBC"
+     ],
+     "svg": {
+      "icerik": "<rect x=\"-2000\" y=\"-2000\" width=\"5000\" height=\"4700\" fill=\"#0a1416\"/><polygon points=\"500,654.58 253,226.76 481,160.94\" fill=\"#ffb04a\" fill-opacity=\".22\" stroke=\"#ffb04a\" stroke-opacity=\".7\" stroke-width=\"2\" stroke-dasharray=\"6 5\" stroke-linejoin=\"round\"/><circle cx=\"500\" cy=\"369.37\" r=\"285.2135748873114\" fill=\"none\" stroke=\"#5fd39d\" stroke-width=\"2.5\"/><line x1=\"478.08\" y1=\"85\" x2=\"253\" y2=\"226.76\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"253\" y1=\"226.76\" x2=\"747\" y2=\"226.76\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"478.08\" y1=\"85\" x2=\"747\" y2=\"226.76\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"478.08\" y1=\"85\" x2=\"500\" y2=\"654.58\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"478.08\" y1=\"85\" x2=\"360.4275\" y2=\"22.98000000000001\" stroke=\"#5fd39d\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"10 7\"/><line x1=\"253\" y1=\"226.76\" x2=\"360.4275\" y2=\"22.980000000000018\" stroke=\"#5fd39d\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"10 7\"/><line x1=\"500\" y1=\"654.58\" x2=\"253\" y2=\"226.76\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"500\" y1=\"654.58\" x2=\"747\" y2=\"226.76\" stroke=\"#5fd39d\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"10 7\"/><line x1=\"253\" y1=\"226.76\" x2=\"481\" y2=\"160.94\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M273.3078401956802 213.96970576621808 A24 24 0 0 1 276.0583983813642 220.10340446727457\" fill=\"none\" stroke=\"#5fd39d\" stroke-width=\"2.4\"/><path d=\"M276.0583983813642 220.10340446727457 A24 24 0 0 1 277 226.76\" fill=\"none\" stroke=\"#5fd39d\" stroke-width=\"2.4\"/><path d=\"M449.3105597227863 103.11958349785769 A34 34 0 0 0 479.3863825125836 118.97489315260339\" fill=\"none\" stroke=\"#ffb04a\" stroke-width=\"2.4\"/><text x=\"451.9647619246817\" y=\"134.53780718067208\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">60°</text><circle cx=\"478.08\" cy=\"85\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"476.5908330132864\" y=\"65.0555175127134\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">A</text><circle cx=\"253\" cy=\"226.76\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"233.60534756819112\" y=\"221.87661418180681\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">B</text><circle cx=\"747\" cy=\"226.76\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"766.4554044334136\" y=\"222.1245670825361\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">C</text><circle cx=\"500\" cy=\"369.37\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"520\" y=\"369.37\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">O</text><circle cx=\"481\" cy=\"160.94\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"497.38463841038083\" y=\"172.40924688726656\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">I</text><circle cx=\"500\" cy=\"654.58\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"500.3712490946143\" y=\"674.5765540558805\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">D</text><circle cx=\"360.4275\" cy=\"22.98000000000001\" r=\"5.5\" fill=\"#5fd39d\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"351.4494289971698\" y=\"5.1083956772723305\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#5fd39d\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">H</text>",
+      "kutu": {
+       "x": 183,
+       "y": -47.01999999999999,
+       "w": 634,
+       "h": 771.6
+      }
+     }
+    },
+    {
+     "baslik": "Sonuç",
+     "metin": "<p>|DI| = |DB| = |BC| = 13, yani <b>x = 13</b>.</p><p>Aynı yoldan |DC| = |DI| de çıkar: B, I ve C noktaları, merkezi D olan aynı çember üzerindedir.</p>",
+     "ekle": [
+      {
+       "id": "n_x",
+       "tur": "uz",
+       "a": "D",
+       "b": "I",
+       "metin": "13"
+      }
+     ],
+     "vurgu": [
+      "DB",
+      "DC",
+      "AD"
+     ],
+     "bolge": [
+      [
+       "D",
+       "B",
+       "I"
+      ],
+      [
+       "D",
+       "I",
+       "C"
+      ]
+     ],
+     "gizle": [
+      "uDI",
+      "aA1",
+      "aA2",
+      "n_BHA",
+      "n_BAH",
+      "uAB",
+      "uAC",
+      "n_DCB",
+      "n_DBC",
+      "y_ABI",
+      "y_IBC",
+      "uBC"
+     ],
+     "svg": {
+      "icerik": "<rect x=\"-2000\" y=\"-2000\" width=\"5000\" height=\"4700\" fill=\"#0a1416\"/><polygon points=\"500,654.58 253,226.76 481,160.94\" fill=\"#ffb04a\" fill-opacity=\".22\" stroke=\"#ffb04a\" stroke-opacity=\".7\" stroke-width=\"2\" stroke-dasharray=\"6 5\" stroke-linejoin=\"round\"/><polygon points=\"500,654.58 481,160.94 747,226.76\" fill=\"#ffb04a\" fill-opacity=\".22\" stroke=\"#ffb04a\" stroke-opacity=\".7\" stroke-width=\"2\" stroke-dasharray=\"6 5\" stroke-linejoin=\"round\"/><circle cx=\"500\" cy=\"369.37\" r=\"285.2135748873114\" fill=\"none\" stroke=\"#5fd39d\" stroke-width=\"2.5\"/><line x1=\"478.08\" y1=\"85\" x2=\"253\" y2=\"226.76\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"253\" y1=\"226.76\" x2=\"747\" y2=\"226.76\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"478.08\" y1=\"85\" x2=\"747\" y2=\"226.76\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"478.08\" y1=\"85\" x2=\"500\" y2=\"654.58\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"478.08\" y1=\"85\" x2=\"360.4275\" y2=\"22.98000000000001\" stroke=\"#5fd39d\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"10 7\"/><line x1=\"253\" y1=\"226.76\" x2=\"360.4275\" y2=\"22.980000000000018\" stroke=\"#5fd39d\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"10 7\"/><line x1=\"500\" y1=\"654.58\" x2=\"253\" y2=\"226.76\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"500\" y1=\"654.58\" x2=\"747\" y2=\"226.76\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"253\" y1=\"226.76\" x2=\"481\" y2=\"160.94\" stroke=\"#5fd39d\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"10 7\"/><text x=\"470.5147980436259\" y=\"408.52922218047786\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">13</text><circle cx=\"478.08\" cy=\"85\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"476.5908330132864\" y=\"65.0555175127134\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">A</text><circle cx=\"253\" cy=\"226.76\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"233.60534756819112\" y=\"221.87661418180681\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">B</text><circle cx=\"747\" cy=\"226.76\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"766.4554044334136\" y=\"222.1245670825361\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">C</text><circle cx=\"500\" cy=\"369.37\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"520\" y=\"369.37\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">O</text><circle cx=\"481\" cy=\"160.94\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"497.38463841038083\" y=\"172.40924688726656\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">I</text><circle cx=\"500\" cy=\"654.58\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"500.3712490946143\" y=\"674.5765540558805\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">D</text><circle cx=\"360.4275\" cy=\"22.98000000000001\" r=\"5.5\" fill=\"#5fd39d\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"351.4494289971698\" y=\"5.1083956772723305\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#5fd39d\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">H</text>",
+      "kutu": {
+       "x": 183,
+       "y": -47.01999999999999,
+       "w": 634,
+       "h": 771.6
+      }
+     }
+    }
+   ]
   },
   {
    "id": "2026-H47-mat",
