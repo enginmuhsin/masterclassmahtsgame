@@ -29,6 +29,7 @@
          • Çözüm: cozumTarihi geldiğinde yayımlanır.
          Sonra kontrol çalışır, değişiklik varsa docs/sw.js SURUM bir artar.
          Bugüne kadar çözümü yayımlanmamış soru ya da gelecek pazartesinin soruları eksikse
+         (paketler/tatil.json'daki aralıklara düşen pazartesiler hariç)
          çıkış kodu 1 olur (GitHub depo sahibine e-posta gönderir).
      node araclar/paket.js anahtar <gizli-anahtar-dosyası>
          Yeni anahtar çifti üretir (bir kez yapılır). Açık anahtar depoya, gizli anahtar dosyaya.
@@ -100,7 +101,10 @@ function yayinla(bugun, kuru) {
   const sorun = [];
   for (const q of d.veri.sorular) if (!q.cozum && q.cozumTarihi <= bugun && q.tur) sorun.push(`${q.id}: çözüm tarihi geldi (${q.cozumTarihi}) ama pakette çözüm yok`);
   const yarin = gunEkle(bugun, 1), dow = new Date(yarin + "T12:00:00Z").getUTCDay(), pzt = gunEkle(yarin, -((dow + 6) % 7));
-  if (!d.veri.sorular.some((q) => q.baslangic === pzt)) sorun.push(`${pzt} pazartesi başlayan soru yok: o haftanın paketi eksik`);
+  const tatilDosya = path.join(PAKETLER, "tatil.json"), tatil = fs.existsSync(tatilDosya) ? JSON.parse(fs.readFileSync(tatilDosya, "utf8")) : [];
+  const tatilde = tatil.find((t) => t.baslangic <= pzt && pzt <= t.bitis);
+  if (tatilde) console.log(`${pzt} haftası tatilde (${tatilde.ad || "tatil"}, ${tatilde.baslangic} – ${tatilde.bitis}): yeni soru beklenmiyor.`);
+  else if (!d.veri.sorular.some((q) => q.baslangic === pzt)) sorun.push(`${pzt} pazartesi başlayan soru yok: o haftanın paketi eksik`);
   console.log(olay.length ? olay.join("\n") : "Yayımlanacak yeni bir şey yok.");
   if (olay.length && !kuru) {
     yaz(VERI, d);
