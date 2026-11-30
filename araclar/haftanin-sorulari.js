@@ -26,7 +26,7 @@
    ===================================================================== */
 "use strict";
 const fs = require("fs"), path = require("path"), crypto = require("crypto");
-const KOK = path.join(__dirname, "..", "docs"), DOSYA = path.join(KOK, "assets/js/haftanin-sorulari.js");
+const KOK = path.join(__dirname, "..", "docs"), DOSYA = process.env.HS_DOSYA || path.join(KOK, "assets/js/haftanin-sorulari.js");
 const ONEK = "MC.haftaninSorulari = ";
 
 function oku() {

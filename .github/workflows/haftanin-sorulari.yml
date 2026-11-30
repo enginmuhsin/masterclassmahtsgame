@@ -1,0 +1,57 @@
+# Haftanın Soruları — otomatik haftalık yayın (Claude kotasından bağımsız)
+# paketler/*.paket dosyalarındaki şifreli soruları ve çözümleri zamanı gelince veri dosyasına yazar.
+# Gerekli tek ayar: Settings → Secrets and variables → Actions → PAKET_ANAHTARI (gizli anahtar, PEM).
+# Ayrıntı: araclar/paket.js dosyasının başı.
+name: Haftanın Soruları
+
+on:
+  schedule:
+    - cron: "43 16 * * 0"   # Pazar 19:43 (İstanbul, UTC+3)
+    - cron: "17 4 * * 1"    # Yedek: Pazartesi 07:17 (pazar çalışması gecikir ya da düşerse)
+  workflow_dispatch:
+    inputs:
+      bugun:
+        description: "Tarih (YYYY-AA-GG). Boş bırakılırsa bugün (İstanbul)."
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: haftanin-sorulari
+  cancel-in-progress: false
+
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Zamanı gelen soruları ve çözümleri yayımla
+        env:
+          PAKET_ANAHTARI: ${{ secrets.PAKET_ANAHTARI }}
+        run: |
+          if [ -n "${{ github.event.inputs.bugun }}" ]; then
+            node araclar/paket.js yayinla --bugun "${{ github.event.inputs.bugun }}"
+          else
+            node araclar/paket.js yayinla
+          fi
+      - name: Kaydet ve gönder
+        if: always()
+        run: |
+          if git diff --quiet docs; then echo "Değişiklik yok."; exit 0; fi
+          git config user.name "Muhsin ENGİN"
+          git config user.email "enginmuhsin@users.noreply.github.com"
+          git add docs
+          git commit -m "Haftanın Soruları: otomatik haftalık yayın ($(TZ=Europe/Istanbul date +%F))"
+          git push
+          echo "degisti=1" >> "$GITHUB_ENV"
+      - name: GitHub Pages yeniden oluştur
+        if: always() && env.degisti == '1'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
