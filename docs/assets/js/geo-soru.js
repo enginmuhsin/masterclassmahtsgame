@@ -741,6 +741,7 @@
     const yedek = { S, ekran, secim, olcumler, hs, konum, fare, vurgu, gizli };
     S = { ...q, gorsel: null }; ekran = 1; secim = []; olcumler = []; fare = null; vurgu = new Set(q.vurgu || []); gizli = new Set(q.gizle || []); hs = H.hesapla(S.nesne);
     const icerik = svgYaz(false).replace(/<rect x="0" y="0" width="1000" height="700"[^>]*\/>/, ""), nlar = S.nesne.filter((o) => o.tur === "nokta").map((o) => hs.P(o.id)).filter(Boolean);
+    for (const o of S.nesne) if (o.tur === "cember" && !gizli.has(o.id)) { const m = hs.P(o.m), p = hs.P(o.p); if (m && p) { const r = Math.hypot(p.x - m.x, p.y - m.y); nlar.push({ x: m.x - r + 50, y: m.y - r + 50 }, { x: m.x + r - 50, y: m.y + r - 50 }); } }
     ({ S, ekran, secim, olcumler, hs, konum, fare, vurgu, gizli } = yedek);
     const x0 = Math.min(...nlar.map((p) => p.x)), x1 = Math.max(...nlar.map((p) => p.x)), y0 = Math.min(...nlar.map((p) => p.y)), y1 = Math.max(...nlar.map((p) => p.y));
     return { icerik, kutu: { x: x0 - 70, y: y0 - 70, w: x1 - x0 + 140, h: y1 - y0 + 140 } };
