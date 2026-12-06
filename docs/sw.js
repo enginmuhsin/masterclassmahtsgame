@@ -1,6 +1,6 @@
 /* Çevrimdışı önbellek: site bir kez açıldıktan sonra internetsiz de çalışır.
    Yeni sürüm yayınlanınca SURUM değiştirilir; eski önbellek silinir. */
-const SURUM = "mc-v30";
+const SURUM = "mc-v31";
 const DOSYALAR = [
   "./",
   "./assets/css/fonts.css",
