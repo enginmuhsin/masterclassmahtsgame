@@ -13,6 +13,180 @@ MC.haftaninSorulari = {
  "aciklama": "Haftanın Soruları ve soru bankası. En yeni soru en üstte. cozum alanı pazar akşamı doldurulur.",
  "sorular": [
   {
+   "id": "2026-H51-mat",
+   "hafta": "2026-H51",
+   "tur": "matematik",
+   "baslik": "Bölenlerin çarpımı",
+   "seviye": "Ortaokul 7–8 · Lise 9",
+   "konu": [
+    "Sayılar",
+    "Bölenler"
+   ],
+   "zorluk": 2,
+   "baslangic": "2026-12-14",
+   "cozumTarihi": "2026-12-20",
+   "metin": "n bir pozitif tam sayı olmak üzere n'nin bütün pozitif bölenlerinin çarpımı 2<sup>30</sup> · 3<sup>15</sup> olsun. Buna göre n kaçtır? (Örneğin 12'nin bölenleri 1, 2, 3, 4, 6, 12'dir ve bunların çarpımı 1728 = 12<sup>3</sup> olur.)",
+   "ipuclari": [
+    "Bölenler çarpımında yalnızca 2 ve 3 asal çarpanları var. n'nin başka bir asal böleni olabilir mi? n = 2<sup>a</sup> · 3<sup>b</sup> diyelim.",
+    "Bölenleri ikişer ikişer eşle: k ile n/k. Her çiftin çarpımı n'dir. Örnekteki 12 için 1728 = 12<sup>3</sup> nereden geliyor? Bölen sayısı d ise bölenlerin çarpımı n<sup>d/2</sup> olur.",
+    "d = (a + 1)(b + 1) ve n<sup>d/2</sup> = 2<sup>a·d/2</sup> · 3<sup>b·d/2</sup>. Üsleri karşılaştır: a·d = 60 ve b·d = 30. Buradan a ile b arasındaki ilişkiyi bul ve b'yi dene."
+   ],
+   "birim": "",
+   "esin": "TÜBİTAK Ortaokul 1. aşama sayılar tarzında özgün soru",
+   "hazirlayan": "Master Class",
+   "cevapOzet": "eb5ad4e80eed77069f0122b8afea321704fa139730cbbe9668bc7ed1c10d3fa5",
+   "cozum": null,
+   "cevapAcik": null
+  },
+  {
+   "id": "2026-H51-geo",
+   "hafta": "2026-H51",
+   "tur": "geometri",
+   "baslik": "Karede 135° gören nokta",
+   "seviye": "Ortaokul 7–8 · Lise 9",
+   "konu": [
+    "Geometri",
+    "Uzunluk",
+    "Döndürme"
+   ],
+   "zorluk": 2,
+   "baslangic": "2026-12-14",
+   "cozumTarihi": "2026-12-20",
+   "metin": "ABCD bir kare ve P, karenin iç bölgesinde bir nokta olmak üzere |PA| = 3, |PB| = 6 ve s(APB) = 135° olsun. Buna göre |PC| = x kaç birimdir?",
+   "ipuclari": [
+    "Verilen üç bilgi (PA, PB ve aradaki açı) APB üçgeninde toplanmış; istenen PC ise başka bir yerde. Bu üçgeni, [BA] kenarı [BC] kenarının üzerine gelecek biçimde taşımayı düşün.",
+    "APB üçgenini B etrafında 90° döndür: A noktası C'ye, P noktası yeni bir P' noktasına gider. |BP'|, |P'C| ve s(BP'C) kaçtır? PBP' nasıl bir üçgendir?",
+    "PBP' ikizkenar dik üçgendir: |PP'| = 6√2 ve s(BP'P) = 45°. Öyleyse s(PP'C) = 135° − 45° = 90°. PP'C dik üçgeninde Pisagor teoremini kullan."
+   ],
+   "cevapMetin": "9",
+   "birim": "",
+   "esin": "TÜBİTAK Ortaokul 1. aşama geometri (uzunluk, döndürme) tarzında özgün soru",
+   "hazirlayan": "Master Class",
+   "sekil": {
+    "nesne": [
+     {
+      "id": "A",
+      "tur": "nokta",
+      "ad": "A",
+      "x": 250,
+      "y": 600
+     },
+     {
+      "id": "B",
+      "tur": "nokta",
+      "ad": "B",
+      "x": 669.69,
+      "y": 600
+     },
+     {
+      "id": "C",
+      "tur": "nokta",
+      "ad": "C",
+      "x": 669.69,
+      "y": 180.31
+     },
+     {
+      "id": "D",
+      "tur": "nokta",
+      "ad": "D",
+      "x": 250,
+      "y": 180.31
+     },
+     {
+      "id": "P",
+      "tur": "nokta",
+      "ad": "P",
+      "x": 379.43,
+      "y": 524.18
+     },
+     {
+      "id": "AB",
+      "tur": "parca",
+      "p": "A",
+      "q": "B"
+     },
+     {
+      "id": "BC",
+      "tur": "parca",
+      "p": "B",
+      "q": "C"
+     },
+     {
+      "id": "CD",
+      "tur": "parca",
+      "p": "C",
+      "q": "D"
+     },
+     {
+      "id": "DA",
+      "tur": "parca",
+      "p": "D",
+      "q": "A"
+     },
+     {
+      "id": "PA",
+      "tur": "parca",
+      "p": "P",
+      "q": "A"
+     },
+     {
+      "id": "PB",
+      "tur": "parca",
+      "p": "P",
+      "q": "B"
+     },
+     {
+      "id": "PC",
+      "tur": "parca",
+      "p": "P",
+      "q": "C"
+     },
+     {
+      "id": "aAPB",
+      "tur": "aci",
+      "a": "A",
+      "v": "P",
+      "c": "B",
+      "metin": "135"
+     },
+     {
+      "id": "uPA",
+      "tur": "uz",
+      "a": "P",
+      "b": "A",
+      "metin": "3"
+     },
+     {
+      "id": "uPB",
+      "tur": "uz",
+      "a": "P",
+      "b": "B",
+      "metin": "6"
+     },
+     {
+      "id": "uPC",
+      "tur": "uz",
+      "a": "P",
+      "b": "C",
+      "metin": "x"
+     }
+    ],
+    "olcek": null,
+    "uyduruldu": true
+   },
+   "svg": {
+    "icerik": "<rect x=\"-2000\" y=\"-2000\" width=\"5000\" height=\"4700\" fill=\"#0a1416\"/><line x1=\"250\" y1=\"600\" x2=\"669.69\" y2=\"600\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"669.69\" y1=\"600\" x2=\"669.69\" y2=\"180.31\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"669.69\" y1=\"180.31\" x2=\"250\" y2=\"180.31\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"250\" y1=\"180.31\" x2=\"250\" y2=\"600\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"379.43\" y1=\"524.18\" x2=\"250\" y2=\"600\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"379.43\" y1=\"524.18\" x2=\"669.69\" y2=\"600\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"379.43\" y1=\"524.18\" x2=\"669.69\" y2=\"180.31\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M357.4272898356757 537.0691716345442 A25.5 25.5 0 0 0 404.1021630511639 530.6247164698519\" fill=\"none\" stroke=\"#ffb04a\" stroke-width=\"2.4\"/><text x=\"384.9693324028765\" y=\"564.2993942692364\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">135°</text><text x=\"324.824154223172\" y=\"579.3470275798621\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">3</text><text x=\"519.5053204158024\" y=\"581.4407161185599\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">6</text><text x=\"539.8432075465682\" y=\"365.1455258454267\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ff6fa0\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">x</text><circle cx=\"250\" cy=\"600\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"235.4613309916775\" y=\"613.73415827295\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">A</text><circle cx=\"669.69\" cy=\"600\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"685.2299883347397\" y=\"612.5900263127667\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">B</text><circle cx=\"669.69\" cy=\"180.31\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"683.5006285539744\" y=\"165.84395220026732\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">C</text><circle cx=\"250\" cy=\"180.31\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"237.3297897233617\" y=\"164.83531837013217\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">D</text><circle cx=\"379.43\" cy=\"524.18\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"369.1400848914495\" y=\"541.3298585142509\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">P</text>",
+    "kutu": {
+     "x": 180,
+     "y": 110.31,
+     "w": 559.69,
+     "h": 559.69
+    }
+   },
+   "cozum": null,
+   "cevapAcik": null
+  },
+  {
    "id": "2026-H50-mat",
    "hafta": "2026-H50",
    "tur": "matematik",
@@ -35,8 +209,8 @@ MC.haftaninSorulari = {
    "esin": "TÜBİTAK Ortaokul 1. aşama kombinatorik (satranç tahtası) tarzında özgün soru",
    "hazirlayan": "Master Class",
    "cevapOzet": "a599ec1c989277a222eebde8d190b063b0c032c0771e23eefa79801fc9e7191a",
-   "cozum": null,
-   "cevapAcik": null
+   "cozum": "<p><b>1. Yasak kareler.</b> Satırları ve sütunları 1'den 5'e numaralayalım. Boyalı kareler (i, i) ve (i, 6 − i) kareleridir. Buna göre 1. ve 5. satırlarda 1. ve 5. sütunlar, 2. ve 4. satırlarda 2. ve 4. sütunlar, 3. satırda yalnızca 3. sütun yasaktır. Her satırda ve sütunda bir kale olacağından her satıra farklı bir sütun seçiyoruz.</p>\n<p><b>2. Ortadaki kale 1. ya da 5. sütunda.</b> Diyelim 1. sütunda. 5. sütundaki kaleyi 1. ve 5. satır taşıyamaz (boyalı), öyleyse onu 2. ya da 4. satır taşır. 2. ve 4. satırların kullanabileceği sütunlar {1, 3, 5}'ten 1 çıktı: {3, 5}. Bu iki satır 3. ve 5. sütunları paylaşır: <b>2</b> yol. Geriye 1. ve 5. satırlarla 2. ve 4. sütunlar kalır; ikisi de serbest: <b>2</b> yol. Toplam 2 · 2 = 4; ortadaki kale 5. sütunda da olabileceğinden <b>8</b>.</p>\n<p><b>3. Ortadaki kale 2. ya da 4. sütunda.</b> Diyelim 2. sütunda. Kalan sütunlar 1, 3, 4, 5. 1. ve 5. sütunları 1. ve 5. satırlar taşıyamaz, demek ki bu iki sütunu 2. ve 4. satırlar alır: <b>2</b> yol. Geriye 1. ve 5. satırlar için 3. ve 4. sütunlar kalır: <b>2</b> yol. Toplam 4; ortadaki kale 4. sütunda da olabilir: <b>8</b>.</p>\n<p><b>4. Sonuç.</b> 8 + 8 = <b>16</b> yerleştirme vardır.</p>\n<p><i>Bir adım ileri:</i> Aynı soruyu 6×6'lık tahta için çöz: iki köşegendeki 12 kare boyalı, 6 kale. (Cevap: 80. İpucu: bu kez ortada tek bir satır yoktur; satırları (1, 6), (2, 5), (3, 4) çiftlerine ayır, her çift aynı iki sütunu yasaklar.)</p>",
+   "cevapAcik": "16"
   },
   {
    "id": "2026-H50-geo",
@@ -177,8 +351,165 @@ MC.haftaninSorulari = {
      "h": 560
     }
    },
-   "cozum": null,
-   "cevapAcik": null
+   "cozum": "<p><b>1. Ek çizim: paralel.</b> F'nin [AC]'yi hangi oranda böldüğünü bulmak için D'den BF doğrusuna paralel bir doğru çizelim; AC'yi G noktasında kessin.</p>\n<p><b>2. Orta taban.</b> ADG üçgeninde E, [AD]'nin orta noktasıdır ve EF ∥ DG. Öyleyse F de [AG]'nin orta noktasıdır: <b>|AF| = |FG|</b>.</p>\n<p><b>3. İkinci oran.</b> CBF üçgeninde DG ∥ BF olduğundan |CG| / |CF| = |CD| / |CB| = 1/3. |CG| = m dersek |CF| = 3m, |GF| = 2m ve |AF| = 2m. Böylece |AC| = 5m ve <b>|AF| / |AC| = 2/5</b>.</p>\n<p><b>4. Alanlar.</b> Aynı yüksekliğe sahip üçgenlerin alanları tabanlarıyla orantılıdır: alan(ADC) = 90 · 1/3 = 30, alan(ADF) = 30 · 2/5 = 12, alan(AEF) = 12 · 1/2 = <b>6</b>.</p>\n<p><i>Başka bir yol (Menelaus):</i> ADC üçgeni ve B, E, F doğrusu için (|AE|/|ED|) · (|DB|/|BC|) · (|CF|/|FA|) = 1, yani 1 · (2/3) · (|CF|/|FA|) = 1 ve |CF|/|FA| = 3/2.</p>\n<p><i>Bir adım ileri:</i> |BD| = 2·|DC| yerine |BD| = n·|DC| olsaydı (E yine [AD]'nin orta noktası) |AF| / |AC| oranı kaç olurdu? (Cevap: n / (2n + 1). n = 1 için 1/3: bu durumda E, ABC'nin hangi özel noktasıyla ilişkilidir?)</p>",
+   "cevapAcik": "6",
+   "adimlar": [
+    {
+     "baslik": "Ek çizim: D'den BF'ye paralel",
+     "metin": "<p>F'nin [AC] üzerindeki yerini bulmak için D'den BF doğrusuna <b>paralel</b> bir doğru çizelim; AC'yi <b>G</b> noktasında kessin.</p>",
+     "ekle": [
+      {
+       "id": "G",
+       "tur": "nokta",
+       "ad": "G",
+       "uzerinde": "AC",
+       "t": 0.8
+      },
+      {
+       "id": "DG",
+       "tur": "parca",
+       "p": "D",
+       "q": "G"
+      }
+     ],
+     "vurgu": [
+      "DG",
+      "BF"
+     ],
+     "svg": {
+      "icerik": "<rect x=\"-2000\" y=\"-2000\" width=\"5000\" height=\"4700\" fill=\"#0a1416\"/><line x1=\"380\" y1=\"140\" x2=\"200\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"560\" x2=\"800\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"380\" y1=\"140\" x2=\"800\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"380\" y1=\"140\" x2=\"600\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"560\" x2=\"548\" y2=\"308\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600\" y1=\"560\" x2=\"716\" y2=\"476\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"443.9004978068625\" y1=\"242.5956001185253\" x2=\"426.0995021931375\" y2=\"247.4043998814747\" stroke=\"#5fd39d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"553.9004978068625\" y1=\"452.5956001185253\" x2=\"536.0995021931375\" y2=\"457.4043998814747\" stroke=\"#5fd39d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"400\" y=\"580\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ff6fa0\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">2k</text><text x=\"700\" y=\"580\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ff6fa0\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">k</text><circle cx=\"380\" cy=\"140\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"371.78437545592135\" y=\"121.76532113387427\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">A</text><circle cx=\"200\" cy=\"560\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"182.00583776267771\" y=\"568.7298410854336\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">B</text><circle cx=\"800\" cy=\"560\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"817.9246085464193\" y=\"568.8717759472177\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">C</text><circle cx=\"600\" cy=\"560\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"611.0152620691707\" y=\"576.6932322079185\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">D</text><circle cx=\"490\" cy=\"350\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"485.95816942544263\" y=\"330.4126672156066\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">E</text><circle cx=\"548\" cy=\"308\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"555.8783859715834\" y=\"289.61709939963885\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">F</text><circle cx=\"716\" cy=\"476\" r=\"8\" fill=\"#ffb04a\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"735.1786851162249\" y=\"481.67256883719324\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">G</text>",
+      "kutu": {
+       "x": 130,
+       "y": 70,
+       "w": 740,
+       "h": 560
+      }
+     }
+    },
+    {
+     "baslik": "ADG üçgeninde orta taban",
+     "metin": "<p>ADG üçgeninde E, [AD]'nin orta noktasıdır ve EF ∥ DG. Bir kenarın orta noktasından geçip başka bir kenara paralel olan doğru üçüncü kenarı da ortalar: <b>|AF| = |FG|</b>.</p>",
+     "ekle": [
+      {
+       "id": "cAF",
+       "tur": "centik",
+       "a": "A",
+       "b": "F",
+       "n": 2
+      },
+      {
+       "id": "cFG",
+       "tur": "centik",
+       "a": "F",
+       "b": "G",
+       "n": 2
+      }
+     ],
+     "vurgu": [
+      "DG",
+      "BF",
+      "AD"
+     ],
+     "bolge": [
+      [
+       "A",
+       "D",
+       "G"
+      ]
+     ],
+     "svg": {
+      "icerik": "<rect x=\"-2000\" y=\"-2000\" width=\"5000\" height=\"4700\" fill=\"#0a1416\"/><polygon points=\"380,140 600,560 716,476\" fill=\"#ffb04a\" fill-opacity=\".22\" stroke=\"#ffb04a\" stroke-opacity=\".7\" stroke-width=\"2\" stroke-dasharray=\"6 5\" stroke-linejoin=\"round\"/><line x1=\"380\" y1=\"140\" x2=\"200\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"560\" x2=\"800\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"380\" y1=\"140\" x2=\"800\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"380\" y1=\"140\" x2=\"600\" y2=\"560\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"560\" x2=\"548\" y2=\"308\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600\" y1=\"560\" x2=\"716\" y2=\"476\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"443.9004978068625\" y1=\"242.5956001185253\" x2=\"426.0995021931375\" y2=\"247.4043998814747\" stroke=\"#5fd39d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"553.9004978068625\" y1=\"452.5956001185253\" x2=\"536.0995021931375\" y2=\"457.4043998814747\" stroke=\"#5fd39d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"469.65685424949237\" y1=\"216.92893218813455\" x2=\"454.1005050633883\" y2=\"226.82842712474618\" stroke=\"#ffb04a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"473.8994949366117\" y1=\"221.17157287525382\" x2=\"458.34314575050763\" y2=\"231.07106781186545\" stroke=\"#ffb04a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"637.6568542494924\" y1=\"384.9289321881345\" x2=\"622.1005050633883\" y2=\"394.82842712474616\" stroke=\"#ffb04a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"641.8994949366117\" y1=\"389.17157287525384\" x2=\"626.3431457505076\" y2=\"399.0710678118655\" stroke=\"#ffb04a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"400\" y=\"580\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ff6fa0\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">2k</text><text x=\"700\" y=\"580\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ff6fa0\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">k</text><circle cx=\"380\" cy=\"140\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"371.78437545592135\" y=\"121.76532113387427\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">A</text><circle cx=\"200\" cy=\"560\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"182.00583776267771\" y=\"568.7298410854336\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">B</text><circle cx=\"800\" cy=\"560\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"817.9246085464193\" y=\"568.8717759472177\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">C</text><circle cx=\"600\" cy=\"560\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"611.0152620691707\" y=\"576.6932322079185\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">D</text><circle cx=\"490\" cy=\"350\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"485.95816942544263\" y=\"330.4126672156066\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">E</text><circle cx=\"548\" cy=\"308\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"555.8783859715834\" y=\"289.61709939963885\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">F</text><circle cx=\"716\" cy=\"476\" r=\"5.5\" fill=\"#5fd39d\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"735.1786851162249\" y=\"481.67256883719324\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#5fd39d\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">G</text>",
+      "kutu": {
+       "x": 130,
+       "y": 70,
+       "w": 740,
+       "h": 560
+      }
+     }
+    },
+    {
+     "baslik": "CBF üçgeninde oran",
+     "metin": "<p>CBF üçgeninde DG ∥ BF ve |CD| / |CB| = k / 3k = 1/3. Paralellikten |CG| / |CF| = 1/3 olur. |CG| = m dersek |CF| = 3m, yani |GF| = 2m ve |AF| = |FG| = 2m.</p><p>Böylece |AC| = 2m + 2m + m = 5m ve <b>|AF| / |AC| = 2/5</b>.</p>",
+     "ekle": [
+      {
+       "id": "uCG",
+       "tur": "uz",
+       "a": "G",
+       "b": "C",
+       "metin": "m"
+      },
+      {
+       "id": "uGF",
+       "tur": "uz",
+       "a": "F",
+       "b": "G",
+       "metin": "2m"
+      },
+      {
+       "id": "uAF",
+       "tur": "uz",
+       "a": "A",
+       "b": "F",
+       "metin": "2m"
+      }
+     ],
+     "vurgu": [
+      "DG",
+      "BF"
+     ],
+     "bolge": [
+      [
+       "C",
+       "B",
+       "F"
+      ]
+     ],
+     "gizle": [
+      "cAF",
+      "cFG"
+     ],
+     "svg": {
+      "icerik": "<rect x=\"-2000\" y=\"-2000\" width=\"5000\" height=\"4700\" fill=\"#0a1416\"/><polygon points=\"800,560 200,560 548,308\" fill=\"#ffb04a\" fill-opacity=\".22\" stroke=\"#ffb04a\" stroke-opacity=\".7\" stroke-width=\"2\" stroke-dasharray=\"6 5\" stroke-linejoin=\"round\"/><line x1=\"380\" y1=\"140\" x2=\"200\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"560\" x2=\"800\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"380\" y1=\"140\" x2=\"800\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"380\" y1=\"140\" x2=\"600\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"560\" x2=\"548\" y2=\"308\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600\" y1=\"560\" x2=\"716\" y2=\"476\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"443.9004978068625\" y1=\"242.5956001185253\" x2=\"426.0995021931375\" y2=\"247.4043998814747\" stroke=\"#5fd39d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"553.9004978068625\" y1=\"452.5956001185253\" x2=\"536.0995021931375\" y2=\"457.4043998814747\" stroke=\"#5fd39d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"400\" y=\"580\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ff6fa0\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">2k</text><text x=\"700\" y=\"580\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ff6fa0\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">k</text><text x=\"772.142135623731\" y=\"503.85786437626905\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">m</text><text x=\"646.142135623731\" y=\"377.85786437626905\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">2m</text><text x=\"478.14213562373095\" y=\"209.85786437626905\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">2m</text><circle cx=\"380\" cy=\"140\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"371.78437545592135\" y=\"121.76532113387427\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">A</text><circle cx=\"200\" cy=\"560\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"182.00583776267771\" y=\"568.7298410854336\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">B</text><circle cx=\"800\" cy=\"560\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"817.9246085464193\" y=\"568.8717759472177\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">C</text><circle cx=\"600\" cy=\"560\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"611.0152620691707\" y=\"576.6932322079185\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">D</text><circle cx=\"490\" cy=\"350\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"485.95816942544263\" y=\"330.4126672156066\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">E</text><circle cx=\"548\" cy=\"308\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"555.8783859715834\" y=\"289.61709939963885\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">F</text><circle cx=\"716\" cy=\"476\" r=\"5.5\" fill=\"#5fd39d\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"735.1786851162249\" y=\"481.67256883719324\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#5fd39d\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">G</text>",
+      "kutu": {
+       "x": 130,
+       "y": 70,
+       "w": 740,
+       "h": 560
+      }
+     }
+    },
+    {
+     "baslik": "Alanları zincirle",
+     "metin": "<p>ADC ve ABC üçgenleri A'dan aynı yüksekliğe sahiptir: alan(ADC) = 90 · 1/3 = 30. ADF ile ADC, D'den aynı yüksekliğe sahiptir: alan(ADF) = 30 · 2/5 = 12. AEF ile ADF, F'den aynı yüksekliğe sahiptir ve |AE| = |AD|/2: alan(AEF) = 12 / 2 = <b>6</b>.</p>",
+     "ekle": [],
+     "vurgu": [
+      "AD",
+      "BF"
+     ],
+     "bolge": [
+      [
+       "A",
+       "E",
+       "F"
+      ]
+     ],
+     "gizle": [
+      "cAF",
+      "cFG",
+      "uGF",
+      "uCG"
+     ],
+     "svg": {
+      "icerik": "<rect x=\"-2000\" y=\"-2000\" width=\"5000\" height=\"4700\" fill=\"#0a1416\"/><polygon points=\"380,140 490,350 548,308\" fill=\"#ffb04a\" fill-opacity=\".22\" stroke=\"#ffb04a\" stroke-opacity=\".7\" stroke-width=\"2\" stroke-dasharray=\"6 5\" stroke-linejoin=\"round\"/><line x1=\"380\" y1=\"140\" x2=\"200\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"560\" x2=\"800\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"380\" y1=\"140\" x2=\"800\" y2=\"560\" stroke=\"#eef3ee\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"380\" y1=\"140\" x2=\"600\" y2=\"560\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"560\" x2=\"548\" y2=\"308\" stroke=\"#ffb04a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600\" y1=\"560\" x2=\"716\" y2=\"476\" stroke=\"#5fd39d\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"10 7\"/><line x1=\"443.9004978068625\" y1=\"242.5956001185253\" x2=\"426.0995021931375\" y2=\"247.4043998814747\" stroke=\"#5fd39d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"553.9004978068625\" y1=\"452.5956001185253\" x2=\"536.0995021931375\" y2=\"457.4043998814747\" stroke=\"#5fd39d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"400\" y=\"580\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ff6fa0\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">2k</text><text x=\"700\" y=\"580\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ff6fa0\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">k</text><text x=\"478.14213562373095\" y=\"209.85786437626905\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#ffb04a\" font-family=\"Onest, sans-serif\" font-weight=\"700\" font-size=\"17\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">2m</text><circle cx=\"380\" cy=\"140\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"371.78437545592135\" y=\"121.76532113387427\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">A</text><circle cx=\"200\" cy=\"560\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"182.00583776267771\" y=\"568.7298410854336\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">B</text><circle cx=\"800\" cy=\"560\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"817.9246085464193\" y=\"568.8717759472177\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">C</text><circle cx=\"600\" cy=\"560\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"611.0152620691707\" y=\"576.6932322079185\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">D</text><circle cx=\"490\" cy=\"350\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"485.95816942544263\" y=\"330.4126672156066\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">E</text><circle cx=\"548\" cy=\"308\" r=\"5.5\" fill=\"#eef3ee\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"555.8783859715834\" y=\"289.61709939963885\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#eef3ee\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">F</text><circle cx=\"716\" cy=\"476\" r=\"5.5\" fill=\"#5fd39d\" stroke=\"#0a1416\" stroke-width=\"2\"/><text x=\"735.1786851162249\" y=\"481.67256883719324\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#5fd39d\" font-family=\"Onest, sans-serif\" font-weight=\"800\" font-size=\"18\" paint-order=\"stroke\" stroke=\"#0a1416\" stroke-width=\"4\">G</text>",
+      "kutu": {
+       "x": 130,
+       "y": 70,
+       "w": 740,
+       "h": 560
+      }
+     }
+    }
+   ]
   },
   {
    "id": "2026-H49-mat",
